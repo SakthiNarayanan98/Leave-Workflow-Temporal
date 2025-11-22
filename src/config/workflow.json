@@ -1,0 +1,23 @@
+{
+  "stages": [
+    {
+      "name": "APPLIED",
+      "allowedRoles": ["EMPLOYEE"],
+      "next": "MANAGER_APPROVAL"
+    },
+    {
+      "name": "MANAGER_APPROVAL",
+      "allowedRoles": ["MANAGER"],
+      "next": "HR_APPROVAL"
+    },
+    {
+      "name": "HR_APPROVAL",
+      "allowedRoles": ["HR"],
+      "next": "APPROVED"
+    },
+    {
+      "name": "APPROVED",
+      "allowedRoles": []
+    }
+  ]
+}
